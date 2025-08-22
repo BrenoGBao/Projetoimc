@@ -2,6 +2,7 @@ import {useState, useEffect} from "react"
 import Header from "./components/Header"
 import "./css/global.css"
 import "./css/estilo.css"
+import Resultado from "./components/Resultado"
 
 function App() {
 
@@ -29,14 +30,14 @@ useEffect(()=>{
         <form>
           <div>
             <lable htmlFor="altura"><span className="span">(exemplo: 1.80)</span></lable>
-            <input type="number" id="altura" placeholder="Digite sua Altura"></input>
-            onBlur={({target})=>setAltura(parseFloat(target.value))}
+            <input type="number" id="altura" placeholder="Digite sua Altura"
+            onBlur={({target})=>setAltura(parseFloat(target.value))}/>
           </div>
 
           <div>
             <lable htmlFor="peso"><span className="span">(exemplo: 80)</span></lable>
-            <input type="number" id="peso" placeholder="Digite seu peso"></input>
-            onBlur={({target})=>setPeso(parseFloat(target.value))}
+            <input type="number" id="peso" placeholder="Digite seu peso"
+             onBlur={({target})=>setPeso(parseFloat(target.value))}/>
           </div>
 
           <button onClick={calcularImc}>Calcular</button>
